@@ -1,3 +1,5 @@
+# Tutorial source: Rueda & Pereira (2015), edgeR DE Analysis
+# https://bioconductor.org/packages/edgeR
 #loading and reading the files
 library(edgeR)
 
